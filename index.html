@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IQPulse — AI IQ Test & Brain Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand"><span>IQ</span>Pulse</div>
+    <a href="#pricing" class="nav-link">Unlock report</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="badge">5-minute test • Instant result • Global access</div>
+        <h1>Discover your IQ range and cognitive profile.</h1>
+        <p class="subtext">Answer short logic, pattern, memory, and reasoning questions. Get your basic range for free, then unlock your full AI-style report.</p>
+        <button class="primary-btn" onclick="startTest()">Start free test</button>
+        <p class="micro">No signup required to start.</p>
+      </div>
+      <div class="hero-card">
+        <div class="score-ring">?</div>
+        <h3>Your hidden IQ report</h3>
+        <p>Includes IQ range, strengths, weaknesses, career fit, and percentile-style comparison.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature"><h3>Smart questions</h3><p>Logical sequences, pattern recognition, verbal reasoning, and math thinking.</p></div>
+      <div class="feature"><h3>Paywall-ready</h3><p>Prepared for Paddle or Lemon Squeezy checkout links and webhook verification.</p></div>
+      <div class="feature"><h3>International market</h3><p>English copy, USD pricing, and global-style landing page for ads and TikTok traffic.</p></div>
+    </section>
+
+    <section class="quiz hidden" id="quiz">
+      <div class="progress-wrap"><div id="progress"></div></div>
+      <div class="quiz-card">
+        <p class="step" id="stepText"></p>
+        <h2 id="questionText"></h2>
+        <div id="answers" class="answers"></div>
+      </div>
+    </section>
+
+    <section class="result hidden" id="result">
+      <div class="result-grid">
+        <div class="result-card">
+          <p class="eyebrow">Your preliminary result</p>
+          <h2 id="rangeText">Above Average</h2>
+          <p id="summaryText">You show strong pattern recognition and analytical thinking.</p>
+          <div class="locked-report" id="lockedReport">
+            <h3 id="iqScore">IQ Score: 124</h3>
+            <p id="detailedReport">Detailed cognitive profile is locked until payment.</p>
+          </div>
+        </div>
+
+        <div class="pay-card" id="pricing">
+          <h2>Unlock Full Report</h2>
+          <p class="price">$2.99</p>
+          <ul>
+            <li>Exact score estimate</li>
+            <li>Strengths and weaknesses</li>
+            <li>Career fit suggestions</li>
+            <li>PDF-style report page</li>
+          </ul>
+          <button class="primary-btn" onclick="unlockWithPayment()">Unlock now</button>
+          <button class="ghost-btn" onclick="demoUnlock()">Demo unlock</button>
+          <p class="micro">Replace demo with Paddle/Lemon Squeezy checkout in production.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>IQPulse is an entertainment and self-assessment product. It is not a clinical or official IQ diagnosis.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
